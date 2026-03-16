@@ -1,0 +1,17 @@
+.git
+.next
+.superpowers
+.superpowers/**
+docs/superpowers
+docs/superpowers/**
+node_modules
+playwright-report
+test-results
+coverage
+dist
+tmp
+.vercel
+data/demo
+data/demo/**
+AGENTS.md
+output/playwright/video

@@ -1,0 +1,7 @@
+.superpowers export-ignore
+docs/superpowers export-ignore
+playwright-report export-ignore
+test-results export-ignore
+data/demo export-ignore
+tmp export-ignore
+AGENTS.md export-ignore
